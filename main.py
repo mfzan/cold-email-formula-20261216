@@ -20,7 +20,7 @@ CTA (permission to say no)
 Reply 1 = send the test, 2 = wrong person (who owns {area}?), 3 = close the loop. No reply = I won't chase.
 
 FOLLOW-UP
-Day 3: {Name}, floating this up — send the {metric} test, or park it?
+Day 3: {Name}, one bump — send the {metric} test, or park it?
 Day 7 breakup: Closing your file today. Reply 1/2/3 and I'll act on it, no hard feelings.
 
 KEY: {trigger} proof you looked · {pain} problem · {metric}/{result} your numbers · {area} owner"""
