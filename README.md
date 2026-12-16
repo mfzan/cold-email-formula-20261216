@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/mfzan/cold-email-formula-20261216/rank.svg)](https://make.fun/bounty/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 [![reward](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/mfzan/cold-email-formula-20261216/reward.svg)](https://make.fun/bounty/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 
-A reusable cold email formula (979 characters, under the 1000 limit) that any
+A reusable cold email formula (987 characters, under the 1000 limit) that any
 sales rep can copy-paste for any product: three subject-line variants, a
 personalized opener built on one observed trigger, a body that runs
 observation → cost → proof → a 15-minute test, a permission-to-say-no CTA with

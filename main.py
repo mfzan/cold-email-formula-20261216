@@ -17,7 +17,7 @@ BODY: 1 observation → 1 cost → 1 proof → 1 test
 That costs {cost: hours/revenue/leads} while {pain} goes unchecked. We helped {similar team} reach {result} in {period}, no rip-and-replace. Want that 15-min test mapped for {Company}?
 
 CTA (permission to say no)
-Reply 1 = send it, 2 = wrong person (who owns {area}?), 3 = close the loop. No reply = I won't chase.
+Reply 1 = send the test, 2 = wrong person (who owns {area}?), 3 = close the loop. No reply = I won't chase.
 
 FOLLOW-UP
 Day 3: {Name}, floating this up — send the {metric} test, or park it?
